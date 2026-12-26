@@ -1,0 +1,8 @@
+tools/
+*.zip
+*.class
+*.vvp
+__pycache__/
+*.pyc
+Orbit-save*.json
+.env
