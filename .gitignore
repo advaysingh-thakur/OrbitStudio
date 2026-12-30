@@ -1,4 +1,6 @@
 tools/
+tools.backup-*/
+.orbit-setup-*/
 *.zip
 *.class
 *.vvp
